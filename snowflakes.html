@@ -108,7 +108,7 @@ input::placeholder{color:#8090a5}
 <p class="small">Имя используется только для запоминания выбора в этом браузере.</p>
 </div>
 <div id="resultView" hidden>
-<p class="note" id="resultNote">Теперь у тебя есть своя зимняя снежинка. Её тайное послание вручит хранительница зимних тайн.</p>
+<p class="note" id="resultNote">Теперь у тебя есть своя зимняя снежинка. Её тайное послание вручит хранитель зимних тайн.</p>
 <div class="code" id="code"></div>
 <button type="button" class="primary" id="copy">Скопировать номер и код</button>
 <textarea id="copyFallback" readonly hidden rows="2" aria-label="Текст для ручного копирования"></textarea>
@@ -182,7 +182,7 @@ function showResult(f,animate){
  $('code').textContent=f.code;$('copy').textContent='Скопировать номер и код';
  $('copyFallback').hidden=true;
  $('copyStatus').textContent=persistent?'Опубликуй скопированный текст в теме.':'Опубликуй код в теме: браузер не смог сохранить этот выбор надолго.';
- $('resultNote').textContent='Твоё тайное послание вручит хранительница зимних тайн. Снежинка станет украшением твоего профиля.';
+ $('resultNote').textContent='Твоё тайное послание вручит хранитель зимних тайн. Снежинка станет украшением твоего профиля.';
  $('revealArt').classList.remove('revealed');void $('revealArt').offsetWidth;$('revealArt').classList.add('revealed');
  if(animate)burst();refresh();showDialog();$('copy').focus({preventScroll:true});
 }
